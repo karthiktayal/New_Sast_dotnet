@@ -4,7 +4,7 @@ using System.Text;
 using Core;
 using Infrastructure;
 
-namespace WebSite
+namespace WebSite as
 {
     public partial class Blog : System.Web.UI.Page
     {
