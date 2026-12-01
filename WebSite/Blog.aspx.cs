@@ -6,7 +6,7 @@ using Infrastructure;
 
 namespace WebSite as
 {
-    public partial class Blog : System.Web.UI.Page
+    public partial class Blog : System.Web.UI.Page asdd
     {
         private List<BlogEntry> _blogEntries = new List<BlogEntry>();
         private BlogEntryRepository _repo = new BlogEntryRepository();
