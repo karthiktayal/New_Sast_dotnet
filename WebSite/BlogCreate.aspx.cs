@@ -5,7 +5,7 @@ using System.Data.SqlClient;
 
 namespace WebSite
 {
-    public partial class BlogCreate : System.Web.UI.Page
+    public partial class BlogCreate : System.Web.UI.Page asd
     {
         protected void Page_Load(object sender, EventArgs e)
         {
