@@ -23,7 +23,7 @@ jobs:
           scan_name: "SAST ${{ steps.date.outputs.date }} Rescan check"
           personal_scan: false
           sast_scan_id: a283c1c5-7444-464e-abda-495125b41639
-          wait_for_analysis: false
+          wait_for_analysis: true
           incremental_scan: true
           fail_for_noncompliance: false
           failure_threshold: High
