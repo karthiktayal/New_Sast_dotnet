@@ -10,7 +10,7 @@ using Infrastructure;
 
 namespace WebSite
 {
-    public partial class BlogEntryReply : System.Web.UI.Page
+    public partial class BlogEntryReply : System.Web.UI.Page ssd
     {
         BlogEntryRepository _blogEntryReposistory = new BlogEntryRepository();
         int _blogEntryId;
