@@ -5,7 +5,7 @@ using System.Text;
 
 namespace Core
 {
-    public class Order123 45
+    public class Order123 45 55
     {
         public virtual int OrderId { get; set; }
         public virtual string CustomerId { get; set; }
