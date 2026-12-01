@@ -19,6 +19,7 @@ jobs:
           service_url: https://cloud.appscan.com
           static_analysis_only: true
           open_source_only: false
+          analysis_timeout_minutes: 1
           acceptssl: true
           scan_name: "SAST ${{ steps.date.outputs.date }} Rescan check 1@!#$%^&*()"
           personal_scan: false
